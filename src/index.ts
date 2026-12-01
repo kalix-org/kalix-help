@@ -148,6 +148,9 @@ export default {
       body: JSON.stringify({
         model: env.MODEL,
         max_tokens: MAX_OUTPUT_TOKENS,
+        // Thinking is on by default from Haiku 5.5 and counts against max_tokens.
+        // Off, the reply starts at once and the cap is all answer.
+        thinking: { type: "disabled" },
         stream: true,
         system: [
           { type: "text", text: INSTRUCTIONS },

@@ -6,7 +6,7 @@ compatibility_date = "2026-09-01"
 routes = [{ pattern = "api.kalix.org", custom_domain = true }]
 
 [vars]
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"
 CORPUS_URL = "https://kalix.org/llm/corpus.txt"
 ALLOWED_ORIGINS = "https://kalix.org,http://localhost:8000"
 
